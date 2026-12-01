@@ -186,7 +186,8 @@ REQUIREMENTS:
 4. Include California-specific context - tenant laws, high home values, escrow process, property taxes
 5. Meta title under 60 characters
 6. Meta description under 160 characters
-7. CRITICAL: In content_html, use single quotes for ALL HTML attributes (e.g. href='/#offer' not href="/#offer"). This is required so the JSON stays valid.
+7. LOCAL SPECIFICITY: Include at least two concrete local details a Southern California reader would value, such as the county assessor or recorder (Orange, San Diego, Los Angeles or Riverside), a typical California escrow timeline, or a well-known California rule such as Prop 19 or AB 1482. Only use facts you are highly confident are accurate. Do NOT invent statistics, dollar amounts, dates, or names of local organizations. If you are not sure of a specific number, describe it in general terms instead.
+8. CRITICAL: In content_html, use single quotes for ALL HTML attributes (e.g. href='/#offer' not href="/#offer"). This is required so the JSON stays valid.
 
 Return ONLY valid JSON (no markdown, no backticks):
 {{
